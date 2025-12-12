@@ -67,7 +67,7 @@ import com.senai.carteirasenai.ui.theme.CarteiraSenaiTheme
                             Spacer(modifier = Modifier.height(12.dp))
                             Titulo("")
                             Image(
-                                painter = painterResource(id =R.drawable.pngtree_round_stamp_icon_in_flat_black_and_white_for_user_profile_photo_image_19576116),
+                                painter = painterResource(id = R.drawable.xandao),
                                 contentDescription = "Logo SENAI",
                                 modifier = Modifier
                                     .size(160.dp)
@@ -76,7 +76,7 @@ import com.senai.carteirasenai.ui.theme.CarteiraSenaiTheme
                             )
                             Spacer(modifier = Modifier.height(24.dp))
                             Image(
-                                painter = painterResource(id = R.drawable.download),
+                                painter = painterResource(id = R.drawable.qrcode),
                                 contentDescription = "QR Code",
                                 modifier = Modifier
                                     .size(280.dp)
